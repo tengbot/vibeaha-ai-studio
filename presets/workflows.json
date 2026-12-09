@@ -1,0 +1,62 @@
+{
+  "studio": "VibeAha",
+  "homepage": "https://vibeaha.com/",
+  "workflows": [
+    {
+      "slug": "boom-clap-trend",
+      "name": "Boom Clap Trend AI Video Generator",
+      "url": "https://vibeaha.com/boom-clap-trend",
+      "category": "video-trend",
+      "aspect_ratios": ["9:16", "16:9"]
+    },
+    {
+      "slug": "ai-headshot-generator",
+      "name": "AI Headshot Generator",
+      "url": "https://vibeaha.com/ai-headshot-generator",
+      "category": "portrait-image",
+      "aspect_ratios": ["1:1", "4:5"]
+    },
+    {
+      "slug": "ai-photo-editing-prompts",
+      "name": "AI Photo Editing Prompts",
+      "url": "https://vibeaha.com/ai-photo-editing-prompts",
+      "category": "prompt-library",
+      "aspect_ratios": ["1:1", "16:9", "9:16"]
+    },
+    {
+      "slug": "nano-banana-2",
+      "name": "Nano Banana 2.1 AI Image Generator",
+      "url": "https://vibeaha.com/nano-banana-2",
+      "category": "image-generation",
+      "aspect_ratios": ["1:1", "16:9", "9:16"]
+    },
+    {
+      "slug": "ai-explainer-video-maker",
+      "name": "AI Explainer Video Maker",
+      "url": "https://vibeaha.com/ai-explainer-video-maker",
+      "category": "explainer-video",
+      "aspect_ratios": ["16:9", "9:16"]
+    },
+    {
+      "slug": "ai-voice-clone",
+      "name": "AI Voice Clone Studio",
+      "url": "https://vibeaha.com/ai-voice-clone",
+      "category": "voice-audio",
+      "aspect_ratios": []
+    },
+    {
+      "slug": "seedance-2-5-flash",
+      "name": "Seedance 2.5 Flash AI Video Generator",
+      "url": "https://vibeaha.com/seedance-2-5-flash",
+      "category": "video-generation",
+      "aspect_ratios": ["16:9", "9:16", "1:1"]
+    },
+    {
+      "slug": "kling-4-0-flash",
+      "name": "Kling 4.0 Flash AI Video Generator",
+      "url": "https://vibeaha.com/kling-4-0-flash",
+      "category": "video-generation",
+      "aspect_ratios": ["16:9", "9:16", "1:1"]
+    }
+  ]
+}
